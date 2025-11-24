@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Educa Prime - Ensino de Excelência</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-content">
+      <h1 class="logo">EDUCA <span>PRIME</span></h1>
+      <nav aria-label="Menu Principal">
+        <ul class="nav-links">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#institucional">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="login.html" class="btn-login">Área do Aluno</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+      <h2>Conhecimento que transforma o futuro.</h2>
+      <p>Uma metodologia focada no desenvolvimento humano e técnico.</p>
+      <a href="#cursos" class="btn-cta">Ver Formações</a>
+    </div>
+  </section>
+
+  <section id="cursos" class="container section-padding">
+    <div class="section-header">
+      <h2 class="section-title">Nossas Formações</h2>
+      <p style="color: #666;">Cursos desenhados para a realidade do mercado atual.</p>
+    </div>
+    
+    <div class="cursos-grid">
+      <article class="card">
+        <div class="icon">📊</div>
+        <h3>Gestão de Projetos</h3>
+        <p>Liderança ágil, Scrum e organização estratégica de equipes.</p>
+        <a href="#" class="link-saiba-mais" onclick="abrirModal('gestao', event)">Detalhes &rarr;</a>
+      </article>
+
+      <article class="card">
+        <div class="icon">🖥️</div>
+        <h3>Python Pro</h3>
+        <p>Desenvolvimento backend robusto e ciência de dados.</p>
+        <a href="#" class="link-saiba-mais" onclick="abrirModal('python', event)">Detalhes &rarr;</a>
+      </article>
+
+      <article class="card">
+        <div class="icon">📈</div>
+        <h3>Marketing Digital</h3>
+        <p>Estratégias de SEO, tráfego e posicionamento de marca.</p>
+        <a href="#" class="link-saiba-mais" onclick="abrirModal('marketing', event)">Detalhes &rarr;</a>
+      </article>
+
+      <article class="card">
+        <div class="icon">✒️</div>
+        <h3>Design Gráfico</h3>
+        <p>Comunicação visual, tipografia e ferramentas Adobe.</p>
+        <a href="#" class="link-saiba-mais" onclick="abrirModal('design', event)">Detalhes &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="institucional" class="bg-light section-padding" style="background-color: var(--primary-light);">
+    <div class="container" style="text-align: center;">
+      <h2 class="section-title" style="font-size: 2rem;">Por que a Educa Prime?</h2>
+      <p style="max-width: 700px; margin: 0 auto; color: var(--dark);">
+        Acreditamos que a educação deve ser acessível e prática. Unimos a tradição do ensino com a inovação tecnológica.
+      </p>
+    </div>
+  </section>
+
+  <section id="newsletter" class="newsletter-section">
+    <div class="container">
+      <h2 style="color: white; margin-bottom: 10px;">Newsletter Institucional</h2>
+      <p style="margin-bottom: 30px; opacity: 0.9;">Receba conteúdos exclusivos sobre carreira e educação.</p>
+      <form id="newsletter-form" class="newsletter-form">
+        <input type="text" id="nome-lead" placeholder="Seu nome completo" required>
+        <input type="email" id="email-lead" placeholder="Seu e-mail corporativo ou pessoal" required>
+        <button type="submit">Inscrever-se</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="contato" class="container section-padding">
+    <h2 class="section-title" style="text-align: center;">Fale Conosco</h2>
+    <div class="contact-links" style="margin-top: 40px; flex-direction: column; align-items: center;">
+      
+      <a href="https://wa.me/5511984561234" target="_blank" class="btn-whatsapp" style="width: 100%; max-width: 350px; text-align: center;">
+        (11) 98456-1234
+      </a>
+      
+      <a href="mailto:atendimentoeducaprime@gmail.com" class="btn-email" style="width: 100%; max-width: 350px; text-align: center; word-break: break-all;">
+        atendimentoeducaprime@gmail.com
+      </a>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>Educa Prime &copy; 2025. Todos os direitos reservados.</p>
+      <p style="font-size: 0.8rem; margin-top: 10px; color: #888;">Política de Privacidade | Termos de Uso</p>
+    </div>
+  </footer>
+
+  <div id="modal-curso" class="modal-overlay">
+    <div class="modal-box">
+      <button class="btn-close" onclick="fecharModal()">×</button>
+      <h2 id="modal-titulo" style="color: var(--primary);">Título</h2>
+      <div id="modal-corpo"></div>
+    </div>
+  </div>
+
+  <div id="cookie-banner" class="cookie-banner hidden" style="position: fixed; bottom: 20px; right: 20px; background: white; padding: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.2); border-left: 5px solid var(--primary); max-width: 300px; z-index: 9999;">
+    <p style="font-size: 0.9rem;">Usamos cookies para melhorar sua experiência.</p>
+    <button id="accept-cookies" style="margin-top:10px; background: var(--primary); color: white; border: none; padding: 5px 15px; cursor: pointer;">Aceitar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
